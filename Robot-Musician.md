@@ -10,7 +10,7 @@ The robot musician approach is a technically challenging and musically expressiv
 1. Wikipedia
 1. Online sites
 1. Youtube
-1. Books.
+
 ## EXISTING SOLUTION:
 1. **Shimon-**
    Shimon is a robot musician, built to explore and research robotic musical improvisation in human robot joint ensembles. 
@@ -48,3 +48,8 @@ The robot musician approach is a technically challenging and musically expressiv
 * YouTube
 * https://create.arduino.cc/projecthub/vizulu/piattuino-plate-robot-553073?ref=search&ref_id=robot%20musician&offset=0
 * https://www.semanticscholar.org/paper/Experimental-Robot-Musicians-Sobh-Wang/c6efc04c2955f6e45aac020b2e8301ea9d3215d3
+* https://howtomechatronics.com/projects/arduino-touch-screen-music-player-alarm-clock-project/
+
+
+## References:
+* https://pdfs.semanticscholar.org/c6ef/c04c2955f6e45aac020b2e8301ea9d3215d3.pdf?_ga=2.97473247.1370491744.1549354811- 78074687.1549354811
