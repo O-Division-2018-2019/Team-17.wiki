@@ -1,7 +1,32 @@
 Welcome to the Team-17 wiki!
 
-# Template for problem definition
+#PROBLEM DEFINITION
 ## Need statement - 
+Designers:
+1. Clients: Manikanta Pujar Sir
+2. Users: Shrushti,Shrinidhi,Vishal,Gagan
 
 |sl no.|Question|This question helps the designer to|
 |------|--------|-----------------------------------|
+|1.    |Should the robot be portable or fixed?|
+|2.    |What should be the weight of the robot?| Establish client's objectives|
+|3.    |Should it be more of entertaining?         | 
+|4.    |Should it be easy to use(user friendly)? 
+|5.    |How much budget you are planning for?|
+|6.    |How many instruments should it play?|Identify constrains|
+|7.    |What should be the deadline?  |
+|8.    |What are the types of music would you like to hear?|
+|9.    |should it be controlled manually?|
+|10.   |Do you need any power backup? |Establish functions|
+|11.   |Do you require any extra features?|
+
+
+Obtain the information through basic survey and customer interaction and arrive at requirements.
+
+
+|sl no.|observation and from lit.survey |requirements|
+|------|--------------------------------|------------|
+|1.    |The robot should be easy to carry|Light weight components to be used.|
+|2.    |It should play different kinds of music|different types of musical instruments are required.|
+|3.    |It should run even if there is power supply|battery backup to be maintained.| 
+
