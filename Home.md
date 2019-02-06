@@ -38,7 +38,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 | 3.|Entertainment|
 | 4.|User-friendly|
 ## 1.2 Prioritize the identified design objectives
-### Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
+ Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
 
 |objective | Portable|Light weight|Entertainment|User-friendly|score|
 |----------|---------|------------|-------------|-------------|-----|
