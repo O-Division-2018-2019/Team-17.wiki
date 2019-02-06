@@ -65,3 +65,4 @@ Shimon composes and plays his own beats. He uses a process called deep neutral l
 ## References:
 * https://pdfs.semanticscholar.org/c6ef/c04c2955f6e45aac020b2e8301ea9d3215d3.pdf?_ga=2.97473247.1370491744.1549354811- 78074687.1549354811
 * https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
+* https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
