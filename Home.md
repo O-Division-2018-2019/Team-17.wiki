@@ -47,11 +47,12 @@ Obtain the information through basic survey and customer interaction and arrive 
 |Entertainment|1|1|***|1|3|
 |User-friendly|0|1|0|***|1|
 
-### Rank the objectives in order of decreasing value of importance and the list is :-
+### Rank the objectives in order of decreasing value of importance and the list is
 1.  Entertaining
 1. Portable
 1. User-friendly
 1. Light weight
+
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows : 
 ### problem definition version 1.1
 
