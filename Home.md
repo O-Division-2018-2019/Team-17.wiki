@@ -52,6 +52,14 @@ Obtain the information through basic survey and customer interaction and arrive 
 1. Portable
 1. User-friendly
 1. Light weight
+Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows : 
+### problem definition version 1.1
+
+" Design a robot musician which can play musical instruments and is portable, has a lightweight, entertaining and easy to use (user-friendly)"
+### 1.3 Identify constraints 
+Cost of the robot should be Rs.4000.
+It should play at least one instrument.
+Time taken should be 3 months.
 
 
 
