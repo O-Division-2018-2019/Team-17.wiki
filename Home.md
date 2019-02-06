@@ -27,8 +27,8 @@ Obtain the information through basic survey and customer interaction and arrive 
 |Sl no.|Observation and from lit.survey |Requirements|
 |------|--------------------------------|------------|
 |1.    |The robot should be easy to carry|Light weight components to be used.|
-|2.    |It should play different kinds of music|different types of musical instruments are required.|
-|3.    |It should run even if there is power supply|battery backup to be maintained.| 
+|2.    |It should play different kinds of music|Different types of musical instruments are required.|
+|3.    |It should run even if there is power supply|Battery backup to be maintained.| 
 ## 1.1 : Prepare a list of objectives
 
 |Sl no.|Objectives|
