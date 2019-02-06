@@ -32,6 +32,17 @@ Obtain the information through basic survey and customer interaction and arrive 
 ## 1.1 : Prepare a list of objectives
 
 |sl no.|objectives|
-| 1.|
-| 1.|
-| 1.|
+|------|----------|
+| 1.|portable|
+| 2.|Light weight|
+| 3.|Entertainment|
+| 4.|User-friendly|
+## 1.2 Prioritize the identified design objectives
+### Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
+
+|objective | Portable|Light weight|Entertainment|User-friendly|score|
+|----------|---------|------------|-------------|-------------|-----|
+| Portable|***|1|0|1|2|
+|Light weight|0|***|0|0|0|
+|Entertainment|1|1|***|1|3|
+|User-friendly|0|1|0|***|1|
