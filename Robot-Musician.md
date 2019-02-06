@@ -12,32 +12,33 @@ The robot musician approach is a technically challenging and musically expressiv
 1. Youtube
 
 ## EXISTING SOLUTION:
+1. **Haile-**
+Haile is a robot percussionist that listens to music in real time and creates an accompanying beat. It listens through a microphone mounted on the drum and analyses the sound, separating it into beats, rhythms, pitches and several other qualities. Detecting changes in these qualities helps Haile to assume either a leading or following style of play, roles that define the robot's collaborative abilities. Haile is not only preloaded with individual beats, but is also programmed to identify pitch, rhythm, and patterns, allowing it to improvise and play different beats every time, rather than simply mimic. Its two robotic arms are responsible for creating different sounds; the right arm plays faster notes, while the left arm has larger motions for louder and slower beats. The arms are driven by two separate means. The left arm uses a linear motor which is responsible for larger movements that correspond to louder sounds. The linear motor, along with a linear encoder is used to control the robot's arm height. The larger motions are louder and more visible, but limit the arm to swinging at a top speed of 11Hz. The right arm, which plays softer and faster notes, is driven by a solenoid, which uses an aluminium stick and return spring capable of hitting the drum at up to 15Hz. Both arms are capable of hitting anywhere on the drum through the use of a linear slide, which allows each of them completely independent movement in a single direction.
+
+1. **Don Cuco El Guapo-**
+Don Cuco El Guapo is a pianist robot. The exterior of the robot was made of a crystal clear plastic, its body is 1.97 m tall (6'5") and weighs 130 kg (290 lb). The robot has 28 degrees of freedom and was provided cameras for eyes. Don Cuco is capable of reading musical scores and play the music on a piano. To perform such tasks the robot required the application of frame grabbing, image processing, pattern recognition and interpretation or analysis of scene. The brains of the robot are based on the ILA 9200 microprocessor and arithmetic logic unit (ALU).
+
+1. **The Trons-**
+The Trons are self-playing robot band of four. Ham plays the rhythm guitar and does the vocals. The vocals are produced through bits of tape loop created on an old tape machine and looped. Wiggy plays lead guitar which is single-string. It is only possible for the robots to play four chords. Swamp performs on the drums, using a pie-plate as a snare. Fifi plays the keyboard, using only one "hand". The robots are made from a combination of scrap parts and more complex equipment and are controlled via a computer using a "top-secret" software package. The use of "flimsy material" makes the robots' actions similar to that of a human to create human-like music.
+
+
 1. **Shimon-**
-   Shimon is a robot musician, built to explore and research robotic musical improvisation in human robot joint ensembles. 
-   Shimon composes and plays his own beats. He uses a process called deep neutral learning along with artificial 
-   intelligence to decode different genres of music eventually creating his own chimes on the marimba.
-   Dr Gil Weinberg, the director of the Georgia tech centre for music technology created Shimon nearly 10 years ago.
+Shimon is a robot musician, built to explore and research robotic musical improvisation in human robot joint ensembles. 
+Shimon composes and plays his own beats. He uses a process called deep neutral learning along with artificial intelligence to decode different genres of music eventually creating his own chimes on the marimba.Dr Gil Weinberg, the director of the Georgia tech centre for music technology created Shimon nearly 10 years ago.
 
 ![](https://i.ytimg.com/vi/PjWSiaMQn08/hqdefault.jpg)
 
-    shimon robot musician
+    Fig: Shimon robot musician
 
-
-1. **The Gibson robot guitar-**
-  The gibson robot is a limited edition self tuning Gibson guitar typically a Les Paul. The first run of limited edition 
+1. **Gibson-**
+  The Gibson robot is a limited edition self tuning Gibson guitar typically a Les Paul. The first run of limited edition 
   robot guitars were exclusively made up of Les Paul bodies. Five different Gibson models were available between 2008 and 
   2011.This is regarded as the most modern unique invasive self tuning model. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Gibson_Robot_Guitar.jpg/1280px-Gibson_Robot_Guitar.jpg)
 
-1. **Halléoojamaflipaphone-**
- A partnership between the Orchestra and The University of Manchester’s School of Electrical and Electronic Engineering 
- develop a completely new, electronically controlled, acoustic instrument for use with schoolchildren and people with 
- dementia.
- It supported the music education in schools, and is particularly effective for children with behavioural issues. It was 
- designed and built by the University’s technical apprentices, the Halléoojamaflipaphone was the first new musical 
- instrument to be completed. A combination of tubular bells, zither, shakers, drums, cymbals and woodblocks, all 
- controlled from a laptop, the Halléoojamaflipaphone can play anything from Beethoven to hip hop.
+    Fig: Gibson robot
+
 
 ## DIY Projects:
 * instructables.com
@@ -53,3 +54,4 @@ The robot musician approach is a technically challenging and musically expressiv
 
 ## References:
 * https://pdfs.semanticscholar.org/c6ef/c04c2955f6e45aac020b2e8301ea9d3215d3.pdf?_ga=2.97473247.1370491744.1549354811- 78074687.1549354811
+* https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
