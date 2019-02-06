@@ -51,7 +51,49 @@ Shimon composes and plays his own beats. He uses a process called deep neutral l
 
 
 ## DIY Projects:
-* instructables.com
+**Robotic drum-**
+The robotic drum consists of two drumsticks controlled by an Arduino, and all of the beats will be written directly into the software of the Arduino. The drivetrain operating the drumsticks functions by turning a spindle/driveshaft which pulls a string that draws the drumstick down to the surface for a strike. After the strike, a return spring will draw the drumstick up while unwinding the spindle to be ready for another strike. The motors are turned on and off by the Arduino via TIP120 transistors and powered by 6-volt lantern batteries wired in series to 12-volts. For our demonstration, we used a snare drum that we had on hand, but any drum is suitable; if you do not have drums handy, plastic buckets make excellent substitutes.
+
+![](http://www.mixdownmag.com.au/sites/default/files/styles/flexslider_h400/public/images/polyend.jpg?itok=tGuP217v&c=a92b611941491fcf50719c1ce099f775)
+
+      fig: Robotic Drum
+
+## The components needed for the project:
+
+1. Arduino
+1. DC Motor
+1. Bread board
+1. TIP 120 transistors
+1. N4004 diodes
+1. Drumsticks
+
+###  **Arduino**
+Arduino is an open-source platform used for building electronics projects. It consists of both a microcontroller and IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board. It does not need a separate piece of hardware (called a programmer) in order to load new code onto the board, a USB cable can be used. Arduino provides a standard form factor that breaks out the functions of the micro-controller into a more accessible package. It can interact with buttons, LEDs, motors, speakers, GPS units, cameras, the internet, and even  smart-phone or TV.
+
+![](https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png)
+
+        fig: Arduino 
+
+###  **DC Motor**
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The principle of working of a DC motor is that - whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. The direction of this force is given by Fleming's left hand rule. When armature windings are connected to a DC supply, current sets up in the winding. Magnetic field can be provided by field winding or by using permanent magnets. The current carrying armature conductors experience force due to the magnetic field. Commutator is made segmented to achieve unidirectional torque. 
+
+![](https://3l4sbp4ao2771ln0f54chhvm-wpengine.netdna-ssl.com/wp-content/uploads/2018/10/Maxon-Brushed-DC-Motor.jpg)
+
+         fig: DC Motor
+
+### **Bread board**
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. It has a number of holes on the plastic box, arranged in a particular fashion. The two larger pieces of wire down each side are typically used to connect a power source to the board. They are usually referred to as power rails. The other smaller pieces of wire running perpendicular all the way across the board are used for components in your circuit. The power rails run horizontally as two rows at the top and bottom. Meanwhile, the vertical columns run inwards as you move down the board.  
+
+![](https://cdn-shop.adafruit.com/970x728/64-02.jpg)
+
+        fig: Bread board
+
+
+## References:
+* https://pdfs.semanticscholar.org/c6ef/c04c2955f6e45aac020b2e8301ea9d3215d3.pdf?_ga=2.97473247.1370491744.1549354811- 78074687.1549354811
+* https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
+* https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
+instructables.com
 * mechatronics.com 
 * engineersgarage.com
 * forums.adafruit.com 
@@ -61,8 +103,3 @@ Shimon composes and plays his own beats. He uses a process called deep neutral l
 * https://www.semanticscholar.org/paper/Experimental-Robot-Musicians-Sobh-Wang/c6efc04c2955f6e45aac020b2e8301ea9d3215d3
 * https://howtomechatronics.com/projects/arduino-touch-screen-music-player-alarm-clock-project/
 
-
-## References:
-* https://pdfs.semanticscholar.org/c6ef/c04c2955f6e45aac020b2e8301ea9d3215d3.pdf?_ga=2.97473247.1370491744.1549354811- 78074687.1549354811
-* https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
-* https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
