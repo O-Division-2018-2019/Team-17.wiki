@@ -61,6 +61,16 @@ Based on the information gathered through interaction with the client, initial s
 1. It should play at least one instrument.
 1. Time taken should be 3 months.
 
+### Problem definition version 1.2
+" Design a robot musician which can play at least one musical instrument, it should be entertaining, portable, user-friendly and of lightweight. Cost of the robot should be Rs.4000 it should be completed in 3 months. "
+
+### Functions: 
+1. Wireless controls 
+1. volume adjustment 
+1. multiple tunes 
+1. Power back up
+
+
 
 
 
