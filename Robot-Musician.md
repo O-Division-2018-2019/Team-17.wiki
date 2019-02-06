@@ -114,7 +114,7 @@ A drumstick is a type of percussion mallet used particularly for playing snare d
 
 ## References:
 * https://pdfs.semanticscholar.org/c6ef/c04c2955f6e45aac020b2e8301ea9d3215d3.pdf?_ga=2.97473247.1370491744.1549354811- 78074687.1549354811
-* https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
+* https://components101.com/microcontrollers/arduino-uno
 * https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
 instructables.com
 * mechatronics.com 
