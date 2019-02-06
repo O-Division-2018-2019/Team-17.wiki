@@ -48,13 +48,13 @@ Obtain the information through basic survey and customer interaction and arrive 
 |User-friendly|0|1|0|***|1|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
-1.  Entertaining
+1. Entertaining
 1. Portable
 1. User-friendly
 1. Light weight
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows : 
-### problem definition version 1.1
+### Problem definition version 1.1
 " Design a robot musician which can play musical instruments and is portable, has a lightweight, entertaining and easy to use (user-friendly)"
 ### 1.3 Identify constraints 
 1. Cost of the robot should be Rs.4000.
