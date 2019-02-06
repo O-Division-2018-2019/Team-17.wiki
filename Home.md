@@ -6,7 +6,7 @@ Designers:
 1. Clients: Manikanta Pujar Sir
 2. Users: Shrushti,Shrinidhi,Vishal,Gagan
 
-|sl no.|Question|This question helps the designer to|
+|Sl no.|Question|This question helps the designer to|
 |------|--------|-----------------------------------|
 |1.    |Should the robot be portable or fixed?|
 |2.    |What should be the weight of the robot?| Establish client's objectives|
@@ -24,16 +24,16 @@ Designers:
 Obtain the information through basic survey and customer interaction and arrive at requirements.
 
 
-|sl no.|observation and from lit.survey |requirements|
+|Sl no.|Observation and from lit.survey |Requirements|
 |------|--------------------------------|------------|
 |1.    |The robot should be easy to carry|Light weight components to be used.|
 |2.    |It should play different kinds of music|different types of musical instruments are required.|
 |3.    |It should run even if there is power supply|battery backup to be maintained.| 
 ## 1.1 : Prepare a list of objectives
 
-|sl no.|objectives|
+|Sl no.|Objectives|
 |------|----------|
-| 1.|portable|
+| 1.|Portable|
 | 2.|Light weight|
 | 3.|Entertainment|
 | 4.|User-friendly|
