@@ -46,3 +46,21 @@ Obtain the information through basic survey and customer interaction and arrive 
 |Light weight|0|***|0|0|0|
 |Entertainment|1|1|***|1|3|
 |User-friendly|0|1|0|***|1|
+
+### Rank the objectives in order of decreasing value of importance and the list is :-
+1.  Entertaining
+1. Portable
+1. User-friendly
+1. Light weight
+
+
+
+
+
+
+
+
+
+
+
+
