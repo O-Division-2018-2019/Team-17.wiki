@@ -57,9 +57,9 @@ Based on the information gathered through interaction with the client, initial s
 ### problem definition version 1.1
 " Design a robot musician which can play musical instruments and is portable, has a lightweight, entertaining and easy to use (user-friendly)"
 ### 1.3 Identify constraints 
-Cost of the robot should be Rs.4000.
-It should play at least one instrument.
-Time taken should be 3 months.
+1. Cost of the robot should be Rs.4000.
+1. It should play at least one instrument.
+1. Time taken should be 3 months.
 
 
 
