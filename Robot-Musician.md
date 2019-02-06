@@ -122,7 +122,7 @@ instructables.com
 * forums.adafruit.com 
 * forum.arduino.cc
 * YouTube
-* https://create.arduino.cc/projecthub/vizulu/piattuino-plate-robot-553073?ref=search&ref_id=robot%20musician&offset=0
+* https://makezine.com/projects/make-robotic-drum-using-arduino-uno/
 * https://www.semanticscholar.org/paper/Experimental-Robot-Musicians-Sobh-Wang/c6efc04c2955f6e45aac020b2e8301ea9d3215d3
 * https://howtomechatronics.com/projects/arduino-touch-screen-music-player-alarm-clock-project/
 
