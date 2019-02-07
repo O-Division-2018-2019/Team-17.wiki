@@ -11,10 +11,13 @@ Designers:
 |1.    |Should the robot be portable or fixed?|Portable|Objectives|
 |2.    |What should be the weight of the robot?| light weight|Objectives|
 |3.    |Should it be more of entertainment?|yes   | Objectives|
-|4.   |what should be the tempo (fast/slow)|adjustable (both)|Objectives|
+|.    |how many bars should the xylophone have?|13-20   | Objectives|
+|.   |what should be the tempo (fast/slow)|adjustable (both)|Objectives|
 |.    |What are the types of music would you like to hear?|melody, pop, etc|objective|
 |.    |Should it be easy to use(user-friendly)?|yes| Objectives|
 |.    |How much budget you are planning for?|Rs.4000|Constraints|
+|.    |what should be the dimensions of the bar?|1 cm thick,1 inch width|Constraints|
+|.    |what material should be the bars made of?|aluminium rectangular bars|Constraints|
 |.    |what should be the base made of (acrylic/wood)?|wooden base|Constraints|
 |.    |which instrument should the robot play?|xylophone|Constraints|
 |.    |What should be the deadline?  |3 months|Constraints|
