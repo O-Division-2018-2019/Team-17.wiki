@@ -1,7 +1,7 @@
 Welcome to the Team-17 wiki!
 
 ### PROBLEM DEFINITION
-## Need statement - There is need for innovative robot musician as an entertainment source in a restaurant. 
+## Need statement - There is need for innovative robot musician which plays xylophone as an entertainment source in a restaurant. 
 Designers:
 1. Clients: Manikanta Pujar Sir
 2. Users: Shrushti,Shrinidhi,Vishal,Gagan
@@ -11,14 +11,16 @@ Designers:
 |1.    |Should the robot be portable or fixed?|Portable|Objectives|
 |2.    |What should be the weight of the robot?| light weight|Objectives|
 |3.    |Should it be more of entertainment?|yes   | Objectives|
-|4.    |Should it be easy to use(user-friendly)?|yes| Objectives|
-|5.    |How much budget you are planning for?|Rs.4000|Constaints|
-|6.    |How many instruments should it play?|one|Constaints|
-|7.    |What should be the deadline?  |3 months|Constaints|
-|8.    |What are the types of music would you like to hear?|melody, pop, etc|Functions|
-|9.    |should it be controlled manually?|wireless controls|Functions|
-|10.   |Do you need any lighting system |yes, while playing music there should be LED lightings.|Functions|
-|11.   |Do you require any extra features?|yes, volume adjustment|Functions|
+|4.   |what should be the tempo (fast/slow)|adjustable (both)|Objectives|
+|.    |What are the types of music would you like to hear?|melody, pop, etc|objective|
+|.    |Should it be easy to use(user-friendly)?|yes| Objectives|
+|.    |How much budget you are planning for?|Rs.4000|Constraints|
+|.    |what should be the base made of (acrylic/wood)?|wooden base|Constraints|
+|.    |which instrument should the robot play?|xylophone|Constraints|
+|.    |What should be the deadline?  |3 months|Constraints|
+|.    |should it be controlled manually?|wireless controls|Functions|
+|.   |Do you need any lighting system |yes, while playing music there should be LED lighting.|Functions|
+|.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
 
 Obtain the information through basic survey and customer interaction and arrive at requirements.
@@ -28,7 +30,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |------|--------------------------------|------------|
 |1.    |The robot should be easy to carry|Light weight components to be used.|
 |2.    |It should play different kinds of music|Different types of musical instruments are required.|
-|3.    |It should be atractive|LED lighting designs.| 
+|3.    |It should be attractive|LED lighting designs.| 
 ## 1.1 : Prepare a list of objectives
 
 |Sl no.|Objectives|
@@ -54,7 +56,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 1. Lightweight
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows : 
-### Problem definition version 1.1
+`### Problem definition version 1.1
 " Design a robot musician which can play musical instruments and is portable, has a lightweight, entertaining and easy to use (user-friendly)"
 ### 1.3 Identify constraints 
 1. Cost of the robot should be Rs.4000.
@@ -68,10 +70,10 @@ Based on the information gathered through interaction with the client, initial s
 1. Wireless controls 
 1. volume adjustment 
 1. multiple tunes 
-1. Power back up
+1. LED lighting system
 
 ### Problem definition 1.3 
-"Design a robot musician which can play at least one musical instrument, it must be entertaining, portable, user-friendly and lightweight. The cost of making of the robot should be Rs.4000 and it should be completed in 3 months. It should have LED lighting system, volume adjustment, also it should have wireless connections and play multiple tunes."
+"Design a robot musician which can play a xylophone , it must be entertaining, portable, user-friendly and lightweight. The cost of making of the robot should be Rs.4000 and it should be completed in 3 months. It should have LED lighting system, volume adjustment, also it should have wireless connections and play multiple tunes."
 
 
 
