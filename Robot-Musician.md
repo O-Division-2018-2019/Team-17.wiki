@@ -129,4 +129,8 @@ instructables.com
 * https://makezine.com/projects/make-robotic-drum-using-arduino-uno/
 * https://www.semanticscholar.org/paper/Experimental-Robot-Musicians-Sobh-Wang/c6efc04c2955f6e45aac020b2e8301ea9d3215d3
 * https://howtomechatronics.com/projects/arduino-touch-screen-music-player-alarm-clock-project/
+* https://www.makeuseof.com/tag/what-is-breadboard/
+* https://en.wikipedia.org/wiki/Haile_(robot)
+* https://en.wikipedia.org/wiki/Don_Cuco_El_Guapo
+
 
