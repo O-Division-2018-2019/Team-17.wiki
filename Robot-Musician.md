@@ -51,7 +51,7 @@ robot guitars were exclusively made up of Les Paul bodies. Five different Gibson
 
    ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Gibson_Robot_Guitar.jpg/1280px-Gibson_Robot_Guitar.jpg)
 
-          fig 5: Gibson robot
+          fig 5: Gibson 
 
 
 ## DIY Projects:
