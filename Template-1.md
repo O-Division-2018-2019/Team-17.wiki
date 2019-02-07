@@ -10,8 +10,8 @@ Designers:
 |------|--------|-------|------------------------------------------------------|
 |1.    |Should the robot be portable or fixed?|Portable|Objectives|
 |2.    |What should be the weight of the robot?| light weight|Objectives|
-|3.    |Should it be more of entertaining?|yes   | Objectives|
-|4.    |Should it be easy to use(user friendly)?|yes| Objectives|
+|3.    |Should it be more of entertainment?|yes   | Objectives|
+|4.    |Should it be easy to use(user-friendly)?|yes| Objectives|
 |5.    |How much budget you are planning for?|Rs.4000|Constaints|
 |6.    |How many instruments should it play?|one|Constaints|
 |7.    |What should be the deadline?  |3 months|Constaints|
