@@ -17,7 +17,7 @@ Designers:
 |7.    |What should be the deadline?  |3 months|Constaints|
 |8.    |What are the types of music would you like to hear?|melody,pop,etc|Functions|
 |9.    |should it be controlled manually?|wireless controls|Functions|
-|10.   |Do you need any power backup? |yes|Functions|
+|10.   |Do you need any lighting system |yes, while playing music there should be LED lightings|Functions|
 |11.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
 
