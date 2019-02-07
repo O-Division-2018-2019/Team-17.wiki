@@ -94,7 +94,7 @@ A breadboard is a solderless device for temporary prototype with electronics and
 
 ### TIP 120 Transistors
  The TIP 120 is a NPN darlington transistor with a current gain of 1000 that is a good choice for interfacing many higher current or higher voltage loads to an Arduino or other microcontroller. It can be used to control DC motors, solenoids or strings of LEDs with minimal current draw from the microcontroller.TIP120 is a Darlington Pair transistor with a peak current of  8A and continous current of 5A. It also has a DC gain of 1000. 
-Simply put you can use this device for switching purpose when other smaller NPN transistors can not handle the required amount of current. You can use the TIP120 for anything from driving a DC motor to powering a 1W+ LED.
+Simply you can use this device for switching purpose when other smaller NPN transistors can not handle the required amount of current. You can use the TIP120 for anything from driving a DC motor to powering a 1W+ LED.
 
    ![](https://images-na.ssl-images-amazon.com/images/I/41mHeIFZsfL._SX342_.jpg)
        
@@ -108,7 +108,7 @@ The 1N400x (or 1N4001 or 1N4000) series is a family of popular 1 A general-purpo
           fig 5: Diodes
 
 ### Drumstick 
-A drumstick is a type of percussion mallet used particularly for playing snare drum, drum kit and some other percussion instruments, and particularly for playing unpitched percussion. Specialized beaters used on some other percussion instruments, such as the metal beater or wand used with a triangle, and particularly beaters or mallets used with tuned percussion such as xylophone and timpani, are not normally referred to as drumsticks. Drumsticks generally have few characteristics namely -They are normally supplied and used in pairs, they are held in the hands, most often one in each hand, they may be used to play at least some sort of drum (as well as other instruments), they are normally used only for unpitched percussion.
+A drumstick is a type of percussion mallet used particularly for playing snare drum, drum kit and some other percussion instruments, and particularly for playing unpitched percussion. Specialized beaters used on some other percussion instruments, such as the metal beater or wand used with a triangle, and particularly beaters or mallets used with tuned percussion such as xylophone and timpani, are not normally referred to as drumsticks.The characteristics of drumsticks are -They are normally supplied and used in pairs, they are held in the hands, most often one in each hand, they may be used to play at least some sort of drum (as well as other instruments), they are normally used only for unpitched percussion.
 
 
    ![](http://www.drumsticks.org/media/imprinted-drumsticks.png)
