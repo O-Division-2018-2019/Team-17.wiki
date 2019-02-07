@@ -24,14 +24,14 @@ Haile is a robot percussionist that listens to music in real time and creates an
 1. **Don Cuco El Guapo-**
 Don Cuco El Guapo is a pianist robot. The exterior of the robot was made of a crystal clear plastic, its body is 1.97 m tall (6'5") and weighs 130 kg (290 lb). The robot has 28 degrees of freedom and was provided cameras for eyes. Don Cuco is capable of reading musical scores and play the music on a piano. To perform such tasks the robot required the application of frame grabbing, image processing, pattern recognition and interpretation or analysis of scene. The brains of the robot are based on the ILA 9200 microprocessor and arithmetic logic unit (ALU).
 
-  ![](https://i.ytimg.com/vi/PWRd4L_QzX4/hqdefault.jpg)
+   ![](https://i.ytimg.com/vi/PWRd4L_QzX4/hqdefault.jpg)
 
           fig 2: Don Cuco E1 Guapo
 
 1. **The Trons-**
 The Trons are self-playing robot band of four. Ham plays the rhythm guitar and does the vocals. The vocals are produced through bits of tape loop created on an old tape machine and looped. Wiggy plays lead guitar which is single-string. It is only possible for the robots to play four chords. Swamp performs on the drums, using a pie-plate as a snare. Fifi plays the keyboard, using only one "hand". The robots are made from a combination of scrap parts and more complex equipment and are controlled via a computer using a "top-secret" software package. The use of "flimsy material" makes the robots' actions similar to that of a human to create human-like music.
 
-  ![](https://i.ytimg.com/vi/VsukwrpqE34/hqdefault.jpg)
+   ![](https://i.ytimg.com/vi/VsukwrpqE34/hqdefault.jpg)
 
           fig 3: The Trons
 
@@ -42,14 +42,14 @@ Shimon composes and plays his own beats. He uses a process called deep neutral l
 
    ![](https://i.ytimg.com/vi/PjWSiaMQn08/hqdefault.jpg)
 
-          fig 4: Shimon robot musician
+          fig 4: Shimon 
 
 1.  **Gibson-**
-  The Gibson robot is a limited edition self tuning Gibson guitar typically a Les Paul. The first run of limited edition 
-  robot guitars were exclusively made up of Les Paul bodies. Five different Gibson models were available between 2008 and 
-  2011.This is regarded as the most modern unique invasive self tuning model. 
+The Gibson robot is a limited edition self tuning Gibson guitar typically a Les Paul. The first run of limited edition 
+robot guitars were exclusively made up of Les Paul bodies. Five different Gibson models were available between 2008 and 
+2011.This is regarded as the most modern unique invasive self tuning model. 
 
-    ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Gibson_Robot_Guitar.jpg/1280px-Gibson_Robot_Guitar.jpg)
+   ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Gibson_Robot_Guitar.jpg/1280px-Gibson_Robot_Guitar.jpg)
 
           fig 5: Gibson robot
 
@@ -58,9 +58,9 @@ Shimon composes and plays his own beats. He uses a process called deep neutral l
 **Robotic drum-**
 The robotic drum consists of two drumsticks controlled by an Arduino, and all of the beats will be written directly into the software of the Arduino. The drivetrain operating the drumsticks functions by turning a spindle/driveshaft which pulls a string that draws the drumstick down to the surface for a strike. After the strike, a return spring will draw the drumstick up while unwinding the spindle to be ready for another strike. The motors are turned on and off by the Arduino via TIP120 transistors and powered by 6-volt lantern batteries wired in series to 12-volts. For our demonstration, we used a snare drum that we had on hand, but any drum is suitable; if you do not have drums handy, plastic buckets make excellent substitutes.
 
-![](http://www.mixdownmag.com.au/sites/default/files/styles/flexslider_h400/public/images/polyend.jpg?itok=tGuP217v&c=a92b611941491fcf50719c1ce099f775)
+   ![](http://www.mixdownmag.com.au/sites/default/files/styles/flexslider_h400/public/images/polyend.jpg?itok=tGuP217v&c=a92b611941491fcf50719c1ce099f775)
 
-      fig: Robotic Drum
+          fig: Robotic Drum
 
 ## The components needed for the project:
 
