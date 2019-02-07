@@ -1,7 +1,7 @@
 Welcome to the Team-17 wiki!
 
-#PROBLEM DEFINITION
-## Need statement - 
+### PROBLEM DEFINITION
+## Need statement - There is need for innovative robot musician as an entertainment source in a restaurant. 
 Designers:
 1. Clients: Manikanta Pujar Sir
 2. Users: Shrushti,Shrinidhi,Vishal,Gagan
