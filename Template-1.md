@@ -15,9 +15,9 @@ Designers:
 |5.    |How much budget you are planning for?|Rs.4000|Constaints|
 |6.    |How many instruments should it play?|one|Constaints|
 |7.    |What should be the deadline?  |3 months|Constaints|
-|8.    |What are the types of music would you like to hear?|melody,pop,etc|Functions|
+|8.    |What are the types of music would you like to hear?|melody, pop, etc|Functions|
 |9.    |should it be controlled manually?|wireless controls|Functions|
-|10.   |Do you need any lighting system |yes, while playing music there should be LED lightings|Functions|
+|10.   |Do you need any lighting system |yes, while playing music there should be LED lightings.|Functions|
 |11.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
 
@@ -28,7 +28,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |------|--------------------------------|------------|
 |1.    |The robot should be easy to carry|Light weight components to be used.|
 |2.    |It should play different kinds of music|Different types of musical instruments are required.|
-|3.    |It should run even if there is no power supply|Battery backup to be maintained.| 
+|3.    |It should be atractive|LED lighting designs.| 
 ## 1.1 : Prepare a list of objectives
 
 |Sl no.|Objectives|
@@ -51,7 +51,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 1. Entertaining
 1. Portable
 1. User-friendly
-1. Light weight
+1. Lightweight
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows : 
 ### Problem definition version 1.1
@@ -71,7 +71,7 @@ Based on the information gathered through interaction with the client, initial s
 1. Power back up
 
 ### Problem definition 1.3 
-"Design a robot musician which can play at least one musical instrument, it must be entertaining, portable, user-friendly and lightweight. The cost of making of the robot should be Rs.4000 and it should be completed in 3 months. It should have a power back up, volume adjustment, also it should have wireless connections and play multiple tunes."
+"Design a robot musician which can play at least one musical instrument, it must be entertaining, portable, user-friendly and lightweight. The cost of making of the robot should be Rs.4000 and it should be completed in 3 months. It should have LED lighting system, volume adjustment, also it should have wireless connections and play multiple tunes."
 
 
 
