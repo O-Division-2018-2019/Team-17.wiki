@@ -71,7 +71,7 @@ Based on the information gathered through interaction with the client, initial s
 1. Power back up
 
 ### Problem definition 1.3 
-"Design a robot musician which can play at least one musical instrument, it must be entertaining, portable, user-friendly and lightweight. The cost of making the robot should be Rs.4000 and it should be completed in 3 months. It should have a power back up, volume adjustment, also it should have wireless connections and play multiple tunes."
+"Design a robot musician which can play at least one musical instrument, it must be entertaining, portable, user-friendly and lightweight. The cost of making of the robot should be Rs.4000 and it should be completed in 3 months. It should have a power back up, volume adjustment, also it should have wireless connections and play multiple tunes."
 
 
 
