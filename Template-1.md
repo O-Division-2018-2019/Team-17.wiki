@@ -13,7 +13,7 @@ Designers:
 |3.    |Should it be more of entertaining?         | 
 |4.    |Should it be easy to use(user friendly)? 
 |5.    |How much budget you are planning for?|
-|6.    |How many instruments should it play?|Identify constrains|
+|6.    |How many instruments should it play?|Identify constraints|
 |7.    |What should be the deadline?  |
 |8.    |What are the types of music would you like to hear?|
 |9.    |should it be controlled manually?|
