@@ -6,19 +6,19 @@ Designers:
 1. Clients: Manikanta Pujar Sir
 2. Users: Shrushti,Shrinidhi,Vishal,Gagan
 
-|Sl no.|Question|This question helps the designer to|
-|------|--------|-----------------------------------|
-|1.    |Should the robot be portable or fixed?|
-|2.    |What should be the weight of the robot?| Establish client's objectives|
-|3.    |Should it be more of entertaining?         | 
-|4.    |Should it be easy to use(user friendly)? 
-|5.    |How much budget you are planning for?|
-|6.    |How many instruments should it play?|Identify constraints|
-|7.    |What should be the deadline?  |
-|8.    |What are the types of music would you like to hear?|
-|9.    |should it be controlled manually?|
-|10.   |Do you need any power backup? |Establish functions|
-|11.   |Do you require any extra features?|
+|Sl no.|Question|Answers|This question helps the designer to establish client's|
+|------|--------|-------|------------------------------------------------------|
+|1.    |Should the robot be portable or fixed?|Portable|Objectives|
+|2.    |What should be the weight of the robot?| light weight|Objectives|
+|3.    |Should it be more of entertaining?|yes   | Objectives|
+|4.    |Should it be easy to use(user friendly)?|yes| Objectives|
+|5.    |How much budget you are planning for?|Rs.4000|Constaints|
+|6.    |How many instruments should it play?|one|Constaints|
+|7.    |What should be the deadline?  |3 months|Constaints|
+|8.    |What are the types of music would you like to hear?|melody,pop,etc|Functions|
+|9.    |should it be controlled manually?|wireless controls|Functions|
+|10.   |Do you need any power backup? |yes|Functions|
+|11.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
 
 Obtain the information through basic survey and customer interaction and arrive at requirements.
