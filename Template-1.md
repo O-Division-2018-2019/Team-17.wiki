@@ -43,15 +43,19 @@ Obtain the information through basic survey and customer interaction and arrive 
 | 2.|Light weight|
 | 3.|Entertainment|
 | 4.|User-friendly|
+| 5.|No.of bars|
+| 6.|Type of music|
 ## 1.2: Prioritize the identified design objectives
  Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
 
-|objective | Portable|Light weight|Entertainment|User-friendly|score|
+|objective | Portable|Light weight|Entertainment|User-friendly|No.of bars|Type of music|score|
 |----------|---------|------------|-------------|-------------|-----|
-| Portable|***|1|0|1|2|
-|Light weight|0|***|0|0|0|
-|Entertainment|1|1|***|1|3|
-|User-friendly|0|1|0|***|1|
+| Portable|***|1|0|1|0|0|2|
+|Light weight|0|***|0|0|0|0|0|
+|Entertainment|1|1|***|1|1|1|5|
+|User-friendly|0|1|0|***|0|0|1|
+|No.of bars|1|1|0|1|***|1|4|
+|Type of music|1|1|0|1|***|3|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
 1. Entertaining
