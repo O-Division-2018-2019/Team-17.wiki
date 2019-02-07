@@ -49,7 +49,7 @@ Obtain the information through basic survey and customer interaction and arrive 
  Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
 
 |objective | Portable|Light weight|Entertainment|User-friendly|No.of bars|Type of music|score|
-|----------|---------|------------|-------------|-------------|-----|
+|----------|---------|------------|-------------|-------------|----------|-------------|-----|
 | Portable|***|1|0|1|0|0|2|
 |Light weight|0|***|0|0|0|0|0|
 |Entertainment|1|1|***|1|1|1|5|
