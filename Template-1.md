@@ -59,8 +59,10 @@ Obtain the information through basic survey and customer interaction and arrive 
 
 ### Rank the objectives in order of decreasing value of importance and the list is
 1. Entertaining
+1. No.of bars
+1. Type of music
 1. Portable
-1. User-friendly
+1. user-friendly
 1. Lightweight
 
 Based on the information gathered through interaction with the client, initial survey and completing phase 1.1 the problem definition is formulated as follows : 
@@ -81,7 +83,7 @@ Based on the information gathered through interaction with the client, initial s
 1. LED lighting system
 
 ### Problem definition 1.3 
-"Design a robot musician which can play a xylophone , it must be entertaining, portable, user-friendly and lightweight. The cost of making of the robot should be Rs.4000 and it should be completed in 3 months. It should have LED lighting system, volume adjustment, also it should have wireless connections and play multiple tunes."
+"Design a robot musician which can play a xylophone, it must be entertaining, portable, user-friendly and lightweight. The cost of making of the robot should be Rs.4000 and it should be completed in 3 months. It should have LED lighting system, volume adjustment, also it should have wireless connections and play multiple tunes."
 
 
 
