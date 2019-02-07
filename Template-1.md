@@ -22,6 +22,7 @@ Designers:
 |.    |which instrument should the robot play?|xylophone|Constraints|
 |.    |What should be the deadline?  |3 months|Constraints|
 |.    |should it be controlled manually?|wireless controls|Functions|
+|.    |how should be the lighting system?|only the played bars should be lit|Functions|
 |.   |Do you need any lighting system |yes, while playing music there should be LED lighting.|Functions|
 |.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
