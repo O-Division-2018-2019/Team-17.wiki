@@ -55,7 +55,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |Entertainment|1|1|***|1|1|1|5|
 |User-friendly|0|1|0|***|0|0|1|
 |No.of bars|1|1|0|1|***|1|4|
-|Type of music|1|1|0|1|***|3|
+|Type of music|1|1|0|1|0|***|3|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
 1. Entertaining
