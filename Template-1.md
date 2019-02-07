@@ -11,20 +11,20 @@ Designers:
 |1.    |Should the robot be portable or fixed?|Portable|Objectives|
 |2.    |What should be the weight of the robot?| light weight|Objectives|
 |3.    |Should it be more of entertainment?|yes   | Objectives|
-|.    |how many bars should the xylophone have?|10-15   | Objectives|
-|.   |what should be the tempo (fast/slow)|adjustable (both)|Objectives|
-|.    |What are the types of music would you like to hear?|melody, pop, etc|objective|
-|.    |Should it be easy to use(user-friendly)?|yes| Objectives|
-|.    |How much budget you are planning for?|Rs.4000|Constraints|
-|.    |what should be the dimensions of the bar?|1 cm thick, 1-inch width|Constraints|
-|.    |what material should be the bars made of?| aluminum rectangular bars|Constraints|
-|.    |what should be the base made of (acrylic/wood)?|wooden base|Constraints|
-|.    |which instrument should the robot play?|xylophone|Constraints|
-|.    |What should be the deadline?  |3 months|Constraints|
-|.    |should it be controlled manually?|wireless controls|Functions|
-|.    |how should be the lighting system?|only the played bars should be lit|Functions|
-|.   |Do you need any lighting system |yes, while playing music there should be LED lighting.|Functions|
-|.   |Do you require any extra features?|yes, volume adjustment|Functions|
+|4.    |how many bars should the xylophone have?|10-15   | Objectives|
+|5.   |what should be the tempo (fast/slow)|adjustable (both)|Objectives|
+|6.    |What are the types of music would you like to hear?|melody, pop, etc|objective|
+|7.    |Should it be easy to use(user-friendly)?|yes| Objectives|
+|8.    |How much budget you are planning for?|Rs.4000|Constraints|
+|9.    |what should be the dimensions of the bar?|1 cm thick, 1-inch width|Constraints|
+|10.    |what material should be the bars made of?| aluminum rectangular bars|Constraints|
+|11.    |what should be the base made of (acrylic/wood)?|wooden base|Constraints|
+|12.    |which instrument should the robot play?|xylophone|Constraints|
+|13.    |What should be the deadline?  |3 months|Constraints|
+|14.    |should it be controlled manually?|wireless controls|Functions|
+|15.    |how should be the lighting system?|only the played bars should be lit|Functions|
+|16.   |Do you need any lighting system |yes, while playing music there should be LED lighting.|Functions|
+|17.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
 
 Obtain the information through basic survey and customer interaction and arrive at requirements.
