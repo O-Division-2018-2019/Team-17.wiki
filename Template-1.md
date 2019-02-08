@@ -17,13 +17,12 @@ Designers:
 |7.    |How much budget you are planning for?|Rs.4000|Constraints|
 |8.    |what should be the dimensions of the bar?|1 cm thick, 1-inch width|Constraints|
 |9.    |what material should be the bars made of?| aluminum rectangular bars|Constraints|
-|10.    |what should be the base made of (acrylic/wood)?|wooden base|Constraints|
-|11.    |which instrument should the robot play?|xylophone|Constraints|
-|12.    |What should be the deadline?  |3 months|Constraints|
-|13.    |should it be controlled manually?|wireless controls|Functions|
-|14.    |how should be the lighting system?|only the played bars should be lit|Functions|
-|15.   |Do you need any lighting system |yes, while playing music there should be LED lighting.|Functions|
-|16.   |Do you require any extra features?|yes, volume adjustment|Functions|
+|10.    |which instrument should the robot play?|xylophone|Constraints|
+|11.    |What should be the deadline?  |3 months|Constraints|
+|12.    |should it be controlled manually?|wireless controls|Functions|
+|13.    |how should be the lighting system?|only the played bars should be lit|Functions|
+|14.   |Do you need any lighting system |yes, while playing music there should be LED lighting.|Functions|
+|15.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
 
 Obtain the information through basic survey and customer interaction and arrive at requirements.
@@ -36,13 +35,13 @@ Obtain the information through basic survey and customer interaction and arrive 
 |3.    |It should be attractive|LED lighting designs.| 
 ## 1.1 : Prepare a list of objectives
 
-|Sl no.|Objectives|
-|------|----------|
-| 1.|Portable|
-| 2.|Light weight|
-| 3.|Entertainment|
-| 4.|User-friendly|
-| 5.|Type of music|
+|Sl no.|Objectives|Answers|
+|------|----------|-------|
+| 1.|Portable|yes, it should be portable.|
+| 2.|Light weight|yes|
+| 3.|Entertainment|It should be entertaining.|
+| 4.|User-friendly|Easy to use.|
+| 5.|Type of music| Melody, Pop etc.|
 ## 1.2: Prioritize the identified design objectives
  Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
 
@@ -68,8 +67,7 @@ Based on the information gathered through interaction with the client, initial s
 1. Cost of the robot should be Rs.4000.
 1. It should play Xylophone as an instrument.
 1. Time taken should be 3 months.
-1. Dimensions of the bar should be(1cm thick and i-inch width).
-1. It should have a wooden base.
+1. Dimensions of the bar should be(1cm thick and 1-inch width).
 1. The material of the bar should be made of aluminum.
 
 ### Problem definition version 1.2
