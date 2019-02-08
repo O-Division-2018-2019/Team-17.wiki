@@ -6,25 +6,24 @@ Designers:
 1. Clients: Manikanta Pujar Sir
 2. Users: Shrushti,Shrinidhi,Vishal,Gagan
 
-|Sl no.|Question|Answers|This question helps the designer to establish client's|
+|Sl no.|Question|Answers|This question helps the designer to establish the client's|
 |------|--------|-------|------------------------------------------------------|
 |1.    |Should the robot be portable or fixed?|Portable|Objectives|
 |2.    |What should be the weight of the robot?| light weight|Objectives|
 |3.    |Should it be more of entertainment?|yes   | Objectives|
-|4.    |how many bars should the xylophone have?|10-15   | Objectives|
-|5.   |what should be the tempo (fast/slow)|adjustable (both)|Objectives|
-|6.    |What are the types of music would you like to hear?|melody, pop, etc|objective|
-|7.    |Should it be easy to use(user-friendly)?|yes| Objectives|
-|8.    |How much budget you are planning for?|Rs.4000|Constraints|
-|9.    |what should be the dimensions of the bar?|1 cm thick, 1-inch width|Constraints|
-|10.    |what material should be the bars made of?| aluminum rectangular bars|Constraints|
-|11.    |what should be the base made of (acrylic/wood)?|wooden base|Constraints|
-|12.    |which instrument should the robot play?|xylophone|Constraints|
-|13.    |What should be the deadline?  |3 months|Constraints|
-|14.    |should it be controlled manually?|wireless controls|Functions|
-|15.    |how should be the lighting system?|only the played bars should be lit|Functions|
-|16.   |Do you need any lighting system |yes, while playing music there should be LED lighting.|Functions|
-|17.   |Do you require any extra features?|yes, volume adjustment|Functions|
+|4.   |what should be the tempo (fast/slow)|adjustable (both)|Objectives|
+|5.    |What are the types of music would you like to hear?|melody, pop, etc|objective|
+|6.    |Should it be easy to use(user-friendly)?|yes| Objectives|
+|7.    |How much budget you are planning for?|Rs.4000|Constraints|
+|8.    |what should be the dimensions of the bar?|1 cm thick, 1-inch width|Constraints|
+|9.    |what material should be the bars made of?| aluminum rectangular bars|Constraints|
+|10.    |what should be the base made of (acrylic/wood)?|wooden base|Constraints|
+|11.    |which instrument should the robot play?|xylophone|Constraints|
+|12.    |What should be the deadline?  |3 months|Constraints|
+|13.    |should it be controlled manually?|wireless controls|Functions|
+|14.    |how should be the lighting system?|only the played bars should be lit|Functions|
+|15.   |Do you need any lighting system |yes, while playing music there should be LED lighting.|Functions|
+|16.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
 
 Obtain the information through basic survey and customer interaction and arrive at requirements.
@@ -43,23 +42,20 @@ Obtain the information through basic survey and customer interaction and arrive 
 | 2.|Light weight|
 | 3.|Entertainment|
 | 4.|User-friendly|
-| 5.|No.of bars|
-| 6.|Type of music|
+| 5.|Type of music|
 ## 1.2: Prioritize the identified design objectives
  Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
 
-|objective | Portable|Light weight|Entertainment|User-friendly|No.of bars|Type of music|score|
-|----------|---------|------------|-------------|-------------|----------|-------------|-----|
-| Portable|***|1|0|1|0|0|2|
-|Light weight|0|***|0|0|0|0|0|
-|Entertainment|1|1|***|1|1|1|5|
-|User-friendly|0|1|0|***|0|0|1|
-|No.of bars|1|1|0|1|***|1|4|
-|Type of music|1|1|0|1|0|***|3|
+|objective | Portable|Light weight|Entertainment|User-friendly|Type of music|score|
+|----------|---------|------------|-------------|-------------|-------------|-----|
+| Portable|***|1|0|1|0|2|
+|Light weight|0|***|0|0|0|0|
+|Entertainment|1|1|***|1|1|4|
+|User-friendly|0|1|0|***|0|1|
+|Type of music|1|1|0|1|***|3|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
 1. Entertaining
-1. No.of bars
 1. Type of music
 1. Portable
 1. user-friendly
