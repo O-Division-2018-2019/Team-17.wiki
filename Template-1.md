@@ -35,13 +35,13 @@ Obtain the information through basic survey and customer interaction and arrive 
 |3.    |It should be attractive|LED lighting designs.| 
 ## 1.1 : Prepare a list of objectives
 
-|Sl no.|Objectives|Answers|
-|------|----------|-------|
-| 1.|Portable|yes, it should be portable.|
-| 2.|Light weight|yes|
-| 3.|Entertainment|It should be entertaining.|
-| 4.|User-friendly|Easy to use.|
-| 5.|Type of music| Melody, Pop etc.|
+|Sl no.|Objectives|
+|------|----------|
+| 1.|It should be portable.|
+| 2.|It should be of lightweight.|
+| 3.|It should be entertaining.|
+| 4.|It should be Easy to use(User-friendly).|
+| 5.|It should play music such as Melody, Pop etc.|
 ## 1.2: Prioritize the identified design objectives
  Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
 
