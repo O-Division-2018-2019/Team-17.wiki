@@ -22,5 +22,22 @@ List of functions of the system:
 |2.|LED lights of the system|
 |3.|Playing the music|
 |4.|Multiple tunes|
+  
+Write the glass box representation of the system in terms of functional blocks:
+
+
+
+
+
+
+
+
+
+Complete the morphological chart by exploring the other alternative means of achieving the functions:
+
+
+|sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-----|--------|------|------|------|------|
+|1.|
 
      
