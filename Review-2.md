@@ -26,6 +26,12 @@ List of functions of the system:
 |4.|Multiple tunes|
   
 
+
+![tree](https://user-images.githubusercontent.com/47131020/52910525-b72f0d80-32be-11e9-9491-e80abb8488aa.PNG)
+
+
+
+
 Write the glass box representation of the system in terms of functional blocks:
 
 
