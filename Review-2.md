@@ -51,8 +51,8 @@ Complete the morphological chart by exploring the other alternative means of ach
 |-----|--------|------|------|------|------|
 |1.|Wireless control|keyboard|mobile(Bluetooth)|remote|PC/Laptop|
 |2.|LED lighting system|bar glows, and then the music is played|all bar glows when music is played|random arrangement of LED|All the time LED is on|
-|3.|Playing the music|one arm plays the whole music|one finger on one bar|two arms to play music|one single handle to control all the bars|
+|3.|Playing the music|one arm plays the whole music|one mallet on each bar|slider mallet|solenoids(to hit the bar)|
 |4.|Power supply|battery|AC supply|both AC and battery(switchable)|solar|
-|5.|Movement of robot|wheels|slider|conveyor belt|
+|5.|Movement of robot|fixed arm|slider|wheels|one mallets above each bar|
  
      
