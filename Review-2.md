@@ -10,9 +10,10 @@ List of the inputs,outputs of the system and represent black box model:
 
                                  BLACK BOX
 
-
-         
-
 <img width="457" alt="github pic" src="https://user-images.githubusercontent.com/47131115/52909232-619d3580-32ab-11e9-84be-153c24f9eb81.PNG">
+
+
+List of functions of the system:
+
 
      
