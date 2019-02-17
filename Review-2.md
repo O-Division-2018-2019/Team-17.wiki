@@ -14,6 +14,8 @@ List of the inputs,outputs of the system and represent black box model:
 
 
 
+
+
 List of functions of the system:
 
 |sl no.|functions|
@@ -23,8 +25,11 @@ List of functions of the system:
 |3.|Playing the music|
 |4.|Multiple tunes|
   
+
 Write the glass box representation of the system in terms of functional blocks:
 
+
+![capture](https://user-images.githubusercontent.com/47131169/52909903-6bc43180-32b5-11e9-868f-10ca0ecdaf61.PNG)
 
 
 
