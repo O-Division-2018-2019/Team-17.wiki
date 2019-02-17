@@ -43,6 +43,10 @@ Complete the morphological chart by exploring the other alternative means of ach
 
 |sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------|------|------|------|------|
-|1.|
-
+|1.|wireless control|keyboard|mobile(Bluetooth)|remote|PC/Laptop|
+|2.|LED lighting system|bar glows, and then the music is played|all bar glows when music is played|random arrangement of LED|all the time LED is on|
+|3.|playing the music|one arm plays the whole music|one finger on one bar|two arms to play music|one single handle to control all the bars|
+|4.|power supply|battery|AC supply|both AC and battery(switchable)|solar|
+|5.|movement of robot|wheels|slider|conveyor belt|
+ 
      
