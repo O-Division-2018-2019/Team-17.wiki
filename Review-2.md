@@ -16,10 +16,10 @@ List of the inputs,outputs of the system and represent black box model:
 
 
 
-List of functions of the system:
+List of functions and sub-functions of the system:
 
-|sl no.|functions|
-|------|---------|
+|sl no.|functions|sub-functions|
+|------|---------|-------------|
 |1.|Wireless controls|
 |2.|LED lights of the system|
 |3.|Playing the music|
@@ -53,6 +53,6 @@ Complete the morphological chart by exploring the other alternative means of ach
 |2.|LED lighting system|bar glows, and then the music is played|all bar glows when music is played|random arrangement of LED|All the time LED is on|
 |3.|Playing the music|one mallet plays the whole music|one mallet on each bar|slider mallet|solenoids(to hit the bar)|
 |4.|Power supply|battery|AC supply|both AC and battery(switchable)|solar|
-|5.|Movement of robot|fixed arm|slider|wheels|one mallets above each bar|
+|5.|Movement of robot|fixed mallet|slider|solenoid|one mallets above each bar|
  
      
