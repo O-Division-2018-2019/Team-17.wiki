@@ -22,7 +22,7 @@ List of functions and sub-functions of the system:
 |------|---------|-------------|
 |1.|Wireless controls|Turning the robot ON/OFF,play and pause,selecting the track|
 |2.|LED lights of the system|Detection of the touch,Response to the touch|
-|3.|Playing the music|Recieves signal from the robot,mallet goes to the respective coordinate,stick hits the bar,goes to the next coordinate and repeats|
+|3.|Playing the music|Recieves signal from the robot,mallet goes to the respective coordinate,mallet hits the bar,goes to the next coordinate and repeats|
 |4.|Multiple tunes|Tunes play according to the movement of the mallet,waits for the next signal|
   
 
