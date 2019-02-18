@@ -11,6 +11,8 @@ List of the inputs,outputs of the system and represent black box model:
                                  BLACK BOX
 
 
+<img width="600" alt="github pic 2" src="https://user-images.githubusercontent.com/47131115/52931732-7218e300-3373-11e9-8fa0-fc49056a853e.PNG">
+
 
 
 
