@@ -38,8 +38,7 @@ Write the glass box representation of the system in terms of functional blocks:
 
 
 
-![capture 5](https://user-images.githubusercontent.com/47131169/52933470-7811c280-3379-11e9-92b8-65d3886f618c.PNG)
-
+![capture 10](https://user-images.githubusercontent.com/47131169/52952829-cd66c780-33ab-11e9-97a0-42fe6df29e77.PNG)
 
 
 
