@@ -29,7 +29,7 @@ List of functions and sub-functions of the system:
   
 
 
-![capture 3](https://user-images.githubusercontent.com/47131020/52931993-6843af80-3374-11e9-8364-740681479735.PNG)
+![capture 4](https://user-images.githubusercontent.com/47131020/52933198-88756d80-3378-11e9-8452-9797f8ac21f6.PNG)
 
 
 
