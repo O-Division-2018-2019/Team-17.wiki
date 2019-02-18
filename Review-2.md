@@ -37,10 +37,8 @@ List of functions and sub-functions of the system:
 Write the glass box representation of the system in terms of functional blocks:
 
 
-![capture 2](https://user-images.githubusercontent.com/47131169/52931835-dcca1e80-3373-11e9-9add-d1e77a390745.PNG)
 
-
-
+![capture 5](https://user-images.githubusercontent.com/47131169/52933470-7811c280-3379-11e9-92b8-65d3886f618c.PNG)
 
 
 
