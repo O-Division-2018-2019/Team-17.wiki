@@ -19,5 +19,13 @@ PUGH Chart
 
 |Objective|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |---------|---------|-------------|-------------|-------------|-------------|
-|easy to use|
-|
+|Easy to use|8|0|0|DATUM|0|
+|Entertaining|7|++|+|DATUM|+|
+|Type of music(tempo)|6|+|0|DATUM|+|
+|Light weight|5|-|--|DATUM|-|
+|Portable|4|0|0|DATUM|0|
+|+Score|-|20|7|0|13|
+|-Score|-|5|10|0|5|
+|Total|-|15|-3|0|8|
+
+The best concept selected is Design 1
