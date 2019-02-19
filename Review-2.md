@@ -51,8 +51,9 @@ PROGRAM DEFINITION
 |sl.no|Sub Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|------------|------|------|------|------|
 |1.|Selecting the saved tune|keyboard|mobile(Bluetooth)|remote|PC/Laptop|
-|2.|Detection of the touch|bar glows, and then the music is played|all bar glows when music is played|random arrangement of LED|All the time LED is on|
-|3.|Movement|one mallet plays the whole music|one mallet on each bar|slider mallet|solenoids(to hit the bar)|
+|2.|Response of the touch|LED connected to that particular bar glows|all the LED bulb glows when music is played|random arrangement of LED||
+|3.|Detection of touch|Capacitive touch sensors|Resistive touch sensors|IR sensors||
+|4.|Movement|one mallet plays the whole music|one mallet on each bar|slider mallet|solenoids(to hit the bar)|
 
 
      
