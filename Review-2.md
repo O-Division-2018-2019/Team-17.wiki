@@ -5,11 +5,12 @@ PROGRAM DEFINITION
 |sl no.|Inputs|Outputs|
 |------|------|-------|
 |1.|Energy-Electrical energy|Energy-sound energy|
-|2.|Material-components|Material-Robot Musician|
-|3.|Data-Programs|Data-music notes/tunes|
+|2.|Data-User input|Data-music notes/tunes|
 
                                  BLACK BOX
 
+
+![black box](https://user-images.githubusercontent.com/47131115/52989533-da2a0080-3429-11e9-86eb-7fbccd22d72e.PNG)
 
 
 
