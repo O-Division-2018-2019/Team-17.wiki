@@ -48,11 +48,11 @@ PROGRAM DEFINITION
 # Complete the morphological chart by exploring the other alternative means of achieving the functions:
 
 
-|sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
-|-----|--------|------|------|------|------|
-|1.|Wireless control|keyboard|mobile(Bluetooth)|remote|PC/Laptop|
-|2.|LED lighting system|bar glows, and then the music is played|all bar glows when music is played|random arrangement of LED|All the time LED is on|
-|3.|Playing the music|one mallet plays the whole music|one mallet on each bar|slider mallet|solenoids(to hit the bar)|
+|sl.no|Sub Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|-----|------------|------|------|------|------|
+|1.|Selecting the saved tune|keyboard|mobile(Bluetooth)|remote|PC/Laptop|
+|2.|Detection of the touch|bar glows, and then the music is played|all bar glows when music is played|random arrangement of LED|All the time LED is on|
+|3.|Movement|one mallet plays the whole music|one mallet on each bar|slider mallet|solenoids(to hit the bar)|
 |4.|Power supply|battery|AC supply|both AC and battery(switchable)|solar|
 
      
