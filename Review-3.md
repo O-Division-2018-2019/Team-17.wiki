@@ -52,3 +52,24 @@ The best concept selected is Design 1
 |4|Type of music(tempo)|0|Has similar tempo compared to datum|
 | |Light weight|0|It has many bars and mallets|
 | |Portable|-4|None of the models are portable| 
+
+# Glass Box Representation:
+
+
+
+## Identified subsystem list:
+|SI.No|Subsystem Name|
+|1.||
+|2.||
+|3.||
+|4.||
+
+### Subsystem 1
+||subsystem2|subsystem3|subsystem4|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction||||
+**Explation:**
+
+
