@@ -73,7 +73,7 @@ The best concept selected is Design 1
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
 
-**Explanation:**
+**Explanation:**There will be interaction of data between Controls and movement as the motion of mellet will depend on the signals given by the controlling unit. In
 
 ### Subsystem 2
 |   |subsystem1|subsystem3|subsystem4|
@@ -83,7 +83,7 @@ The best concept selected is Design 1
 |Material interaction|No|No|No|
 |Spatial interaction|No|Yes|No|
 
-**Explanation:**
+**Explanation:** The movement of mellet will depend on the signals given by controlling unit and also there will be data interaction between movement and notification as which LED to has to be lit should be notified after the mellet hits the bar. There will be spatial(physical) interaction between movement and notification as the bar need to be hit
 
 ### Subsystem 3
 |   |subsystem1|subsystem2|subsystem4|
