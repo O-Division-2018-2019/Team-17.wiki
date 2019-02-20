@@ -99,9 +99,9 @@ The best concept selected is Design 1
 |   |subsystem1|subsystem2|subsystem3|
 |---|----------|----------|----------|
 |Energy interaction|yes|yes|yes|
-|Data interaction||||
-|Material interaction||||
-|Spatial interaction||||
+|Data interaction|No|No|No|
+|Material interaction|No|No|No|
+|Spatial interaction|No|No|No|
 
 **Explanation:**
 
