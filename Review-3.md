@@ -75,4 +75,34 @@ The best concept selected is Design 1
 
 **Explanation:**
 
+### Subsystem 2
+|   |subsystem1|subsystem3|subsystem4|
+|---|----------|----------|----------|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction||||
+
+**Explanation:**
+
+### Subsystem 3
+|   |subsystem1|subsystem2|subsystem4|
+|---|----------|----------|----------|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction||||
+
+**Explanation:**
+
+### Subsystem 4
+|   |subsystem1|subsystem2|subsystem3|
+|---|----------|----------|----------|
+|Energy interaction||||
+|Data interaction||||
+|Material interaction||||
+|Spatial interaction||||
+
+**Explanation:**
+
 
