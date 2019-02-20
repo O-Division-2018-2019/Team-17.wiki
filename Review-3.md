@@ -59,13 +59,15 @@ The best concept selected is Design 1
 
 ## Identified subsystem list:
 |SI.No|Subsystem Name|
+|-----|--------------|
 |1.||
 |2.||
 |3.||
 |4.||
 
 ### Subsystem 1
-||subsystem2|subsystem3|subsystem4|
+|   |subsystem2|subsystem3|subsystem4|
+|---|----------|----------|----------|
 |Energy interaction||||
 |Data interaction||||
 |Material interaction||||
