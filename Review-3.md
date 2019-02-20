@@ -60,10 +60,10 @@ The best concept selected is Design 1
 ## Identified subsystem list:
 |SI.No|Subsystem Name|
 |-----|--------------|
-|1.||
-|2.||
-|3.||
-|4.||
+|1.|Controls|
+|2.|Movements|
+|3.|Notifications|
+|4.|Output|
 
 ### Subsystem 1
 |   |subsystem2|subsystem3|subsystem4|
