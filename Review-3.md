@@ -72,6 +72,7 @@ The best concept selected is Design 1
 |Data interaction||||
 |Material interaction||||
 |Spatial interaction||||
-**Explation:**
+
+**Explanation:**
 
 
