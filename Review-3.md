@@ -31,7 +31,12 @@ Below are the identified and prioritized objectives
 The best concept selected is Design 1
 
 
-###Justifications:
+### Justifications:
+
 |Design idea no.|objective|score given|justification|
 |---------------|---------|-----------|-------------|
 |1|Easy to use|0|Since both datum and design 1 are based on program| 
+| |Entertaining|7|It can be operated without mallets|
+| |Type of music(tempo)|0|It can play faster tunes|
+| |Light weight|0|Aluminium bars are used which makes it heavy|
+| |Portable|-4|None of the models are portable| 
