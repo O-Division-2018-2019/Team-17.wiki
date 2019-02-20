@@ -39,12 +39,14 @@ The best concept selected is Design 1
 | |Entertaining|7|It can be operated without mallets|
 |1|Type of music(tempo)|0|It can play faster tunes|
 | |Light weight|0|Aluminium bars are used which makes it heavy|
-| |Portable|-4|None of the models are portable| 
+| |Portable|-4|None of the models are portable|
+|-|--------|--|-------------------------------| 
 | |Easy to use|0|Since both datum and design 1 are based on program| 
 | |Entertaining|-7|It is attractive and uses interesting mechanisms|
 |2|Type of music(tempo)|0|Has similar tempo compared to datum|
 | |Light weight|0|Aluminium bars are used which makes it heavy|
 | |Portable|-4|None of the models are portable| 
+|-|--------|--|-------------------------------|
 | |Easy to use|9|Since both datum and design 1 are based on program| 
 | |Entertaining|-14|It can play faster tunes|
 |4|Type of music(tempo)|0|Has similar tempo compared to datum|
