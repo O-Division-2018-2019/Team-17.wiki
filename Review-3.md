@@ -30,7 +30,14 @@ Below are the identified and prioritized objectives
 
 The best concept selected is Design 1
 
+
 ![img_0259](https://user-images.githubusercontent.com/47131020/53144494-80a90980-35c2-11e9-82ea-b65dba9672f0.JPG)
+
+
+
+
+![img_0260](https://user-images.githubusercontent.com/47131020/53144626-0cbb3100-35c3-11e9-9910-16e727db6b40.JPG)
+
 
 
 
