@@ -118,6 +118,6 @@ The best concept selected is Design 1
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
 
-**Explanation:** 
+**Explanation:** There will be energy interaction between all the sub-systems as all the sub-systems will work on the same energy source.
 
 
