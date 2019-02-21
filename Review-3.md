@@ -86,7 +86,7 @@ The best concept selected is Design 1
 |Material interaction|No|No|No|
 |Spatial interaction|No|Yes|No|
 
-**Explanation:** The movement of mallet will depend on the signals given by controlling unit and also there will be data interaction between movement and notification as which LED to has to be lit should be notified after the mallet hits the bar. There will be spatial(physical) interaction between movement and notification as the bar need to be hit by the mallet
+**Explanation:** The movement of mallet will depend on the signals given by controlling unit and also there will be data interaction between movement and notification as which LED that has to be lit should be notified after the mallet hits the bar. There will be spatial(physical) interaction between movement and notification as the bar need to be hit by the mallet
 
 ### Subsystem 3
 |   |subsystem1|subsystem2|subsystem4|
@@ -96,7 +96,7 @@ The best concept selected is Design 1
 |Material interaction|No|No|No|
 |Spatial interaction|No|Yes|No|
 
-**Explanation:** There will be data interaction between notification and movement as which LED to has to be lit should be notified after the mallet hits the bar . There will be spatial(physical) interaction between notification and movement as the bar need to be hit by the mallet.
+**Explanation:** There will be data interaction between notification and movement as which LED has to be lit should be notified after the mallet hits the bar . There will be spatial(physical) interaction between notification and movement as the bar need to be hit by the mallet.
 
 ### Subsystem 4
 |   |subsystem1|subsystem2|subsystem3|
@@ -106,6 +106,6 @@ The best concept selected is Design 1
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
 
-**Explanation:**
+**Explanation:** 
 
 
