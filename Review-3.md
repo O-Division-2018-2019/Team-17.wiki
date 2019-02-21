@@ -56,6 +56,9 @@ The best concept selected is Design 1
 # Glass Box Representation:
 
 
+![pugh](https://user-images.githubusercontent.com/47131020/53143842-c57f7100-35bf-11e9-9771-062e8e859b97.PNG)
+
+
 
 ## Identified subsystem list:
 |SI.No|Subsystem Name|
@@ -73,7 +76,7 @@ The best concept selected is Design 1
 |Material interaction|No|No|No|
 |Spatial interaction|No|No|No|
 
-**Explanation:**There will be the interaction of data between Controls and movement as the motion of mallet will depend on the signals given by the controlling unit. 
+**Explanation:** There will be the interaction of data between Controls and movement as the motion of mallet will depend on the signals given by the controlling unit. 
 
 ### Subsystem 2
 |   |subsystem1|subsystem3|subsystem4|
