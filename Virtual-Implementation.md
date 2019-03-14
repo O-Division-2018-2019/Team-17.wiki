@@ -27,3 +27,5 @@
 |SI.No|Part name|Material with which the part is made of|Description of the part|Quantity|Fabrication process|
 |-----|---------|---------------------------------------|-----------------------|--------|-------------------|
 |1.|shift resistor|-|SN74HC164N|1|-
+|2.| Solenoid|Nylon rod|Tough and Reliable  (radius=6.5mm)|8|Cutting|
+|3.|Arduino|-| |1|-|
