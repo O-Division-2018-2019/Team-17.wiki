@@ -19,10 +19,15 @@
 ![vi 3](https://user-images.githubusercontent.com/47131162/54331825-afeeeb80-4641-11e9-9c2d-ced90656dad2.PNG)
 
 
-             Fig: Slug
+
+                   ### Fig: Slug
 
 
-             Fig: Bars
+![vi 4](https://user-images.githubusercontent.com/47131162/54331972-37d4f580-4642-11e9-89c8-b7f00c5f2360.PNG)
+
+
+
+                   ### Fig: Bars
 
 
 
@@ -45,5 +50,7 @@
 |-----|---------|---------------------------------------|-----------------------|--------|-------------------|
 |1.|shift resistor|-|SN74HC164N|1|-|
 |2.| Solenoid|Nylon rod|Tough and Reliable  (radius=6.5mm)|8|Cutting|
-|3.|Arduino|-| |1|-|
+|3.|Arduino|-|2560|1|-|
 |4.|LED|LED BULBS|-|8|-|
+|5.|Slug|Steel slug|length=0.5 inch|8|-|
+|6.|Bar|6061 aluminium alloy bar|38.1mm * 9.5mm and varying length|8|cutting|
