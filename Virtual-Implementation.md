@@ -14,6 +14,8 @@
 ## Subsystem 2- Movement
 
 ### 3D model
+ 
+ ![image](https://user-images.githubusercontent.com/47131020/54332439-25f45200-4644-11e9-89bc-2db67ad5a1c3.png)
 
 
 ![vi 6](https://user-images.githubusercontent.com/47131162/54332311-a5355600-4643-11e9-9e3b-7dff039a4f75.PNG)
@@ -37,8 +39,12 @@
                      Fig: acrylic sheet
 
 
+###  CIRCUIT DIG:
 
 
+![image](https://user-images.githubusercontent.com/47131020/54332439-25f45200-4644-11e9-89bc-2db67ad5a1c3.png)
+
+   
 
 
 
@@ -62,4 +68,3 @@
 |5.|Slug|Steel slug|length=0.5 inch|8|-|
 |6.|Bar|6061 aluminium alloy bar|38.1mm * 9.5mm and varying length|8|cutting|
 |7.| Housing of solenoid and bars|Acrylic sheet|High strength/capability  (20cm and 30 cm cross section)|1|Cutting|
-|8.|winding wire| thin insulated copper wire| 600 windings on each solenoid| 30-meter wire for 600 windings on each solenoid|-|
