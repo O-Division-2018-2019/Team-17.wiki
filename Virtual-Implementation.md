@@ -54,3 +54,4 @@
 |4.|LED|LED BULBS|-|8|-|
 |5.|Slug|Steel slug|length=0.5 inch|8|-|
 |6.|Bar|6061 aluminium alloy bar|38.1mm * 9.5mm and varying length|8|cutting|
+|7.| Housing of solenoid and bars|Acrylic sheet|High strength/capability  (20cm and 30 cm cross section)|1|Cutting|
