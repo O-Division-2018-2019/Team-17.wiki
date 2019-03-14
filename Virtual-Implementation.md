@@ -11,6 +11,21 @@
 
 
 
+## Subsystem 2- Movement
+
+### 3D model
+
+
+![vi 3](https://user-images.githubusercontent.com/47131162/54331825-afeeeb80-4641-11e9-9c2d-ced90656dad2.PNG)
+
+
+             Fig: Slug
+
+
+             Fig: Bars
+
+
+
 
 
 
