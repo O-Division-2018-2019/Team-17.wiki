@@ -5,8 +5,13 @@
 
 ![Vi 2](https://user-images.githubusercontent.com/47131115/54331484-39052300-4640-11e9-9672-b882c907872f.PNG)
 
+      
+            Fig: Solenoid
+
 
 ### Flow chart:
+
+
 ![Vi 1](https://user-images.githubusercontent.com/47131169/54331075-51743e00-463e-11e9-8911-d5ce49deb603.PNG)
 
 
@@ -38,13 +43,13 @@
                      Fig: acrylic sheet
 
 
-###  CIRCUIT DIG:
+###  Circuit diagram:
 
 
 ![image](https://user-images.githubusercontent.com/47131020/54332439-25f45200-4644-11e9-89bc-2db67ad5a1c3.png)
 
    
-### FLOW CHART:
+### Flow chart:
 
 
 ![image](https://user-images.githubusercontent.com/47131020/54332573-c8acd080-4644-11e9-91fd-d21226d8c24e.png)
