@@ -47,6 +47,7 @@
 ### FLOW CHART:
 
 
+![image](https://user-images.githubusercontent.com/47131020/54332573-c8acd080-4644-11e9-91fd-d21226d8c24e.png)
 
 
 
