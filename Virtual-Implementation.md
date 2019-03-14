@@ -16,7 +16,7 @@
 ### 3D model
 
 
-![vi 3](https://user-images.githubusercontent.com/47131162/54331825-afeeeb80-4641-11e9-9c2d-ced90656dad2.PNG)
+![vi 6](https://user-images.githubusercontent.com/47131162/54332311-a5355600-4643-11e9-9e3b-7dff039a4f75.PNG)
 
 
 
