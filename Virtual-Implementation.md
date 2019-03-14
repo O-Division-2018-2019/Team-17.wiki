@@ -1,3 +1,19 @@
+## Subsystem 1- Controlling
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## BILL OF MATERIALS(BOM)
 
 |SI.No|Part name|Material with which the part is made of|Description of the part|Quantity|Fabrication process|
