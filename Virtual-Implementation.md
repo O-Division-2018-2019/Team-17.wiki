@@ -15,7 +15,6 @@
 
 ### 3D model
  
- ![image](https://user-images.githubusercontent.com/47131020/54332439-25f45200-4644-11e9-89bc-2db67ad5a1c3.png)
 
 
 ![vi 6](https://user-images.githubusercontent.com/47131162/54332311-a5355600-4643-11e9-9e3b-7dff039a4f75.PNG)
@@ -29,7 +28,7 @@
 
 
 
-                    Fig:  6061 aluminum allo bars
+                    Fig: Bars
 
 
 ![vi 5](https://user-images.githubusercontent.com/47131162/54332244-4bcd2700-4643-11e9-8259-4eaacf4d8521.PNG)
@@ -45,7 +44,7 @@
 ![image](https://user-images.githubusercontent.com/47131020/54332439-25f45200-4644-11e9-89bc-2db67ad5a1c3.png)
 
    
-
+### FLOW CHART:
 
 
 
