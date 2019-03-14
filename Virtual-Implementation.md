@@ -20,21 +20,21 @@
 
 
 
-                   ### Fig: Slug
+                    Fig: Slug
 
 
 ![vi 4](https://user-images.githubusercontent.com/47131162/54331972-37d4f580-4642-11e9-89c8-b7f00c5f2360.PNG)
 
 
 
-                   ### Fig: Bars
+                    Fig: Bars
 
 
 ![vi 5](https://user-images.githubusercontent.com/47131162/54332244-4bcd2700-4643-11e9-8259-4eaacf4d8521.PNG)
 
 
                    
-                   ### Fig: acrylic sheet
+                     Fig: acrylic sheet
 
 
 
