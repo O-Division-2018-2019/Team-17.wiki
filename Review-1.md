@@ -1,7 +1,7 @@
 Welcome to the Team-17 wiki!
 
 ### PROBLEM DEFINITION
-## Need statement - There is need for innovative robot musician which plays xylophone as an entertainment source in a restaurant. 
+## Need statement - There is a need for innovative robot musician which plays xylophone(at least three tunes) as an entertainment source in a restaurant. 
 Designers:
 1. Clients: Manikanta Pujar Sir
 2. Users: Shrushti,Shrinidhi,Vishal,Gagan
