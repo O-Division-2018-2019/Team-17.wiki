@@ -2,7 +2,7 @@
 
 ### Fabrication plan:
 
-The 
+Nylon is cut into required dimensions by using lathe machine and copper wire is wound around it upto 400 turns to make a solenoid.8 such solenoids are made. A screw is placed inside each solenoid which acts as a slug to hit the xylophone tubes. 2 magnets are placed on each screw.
 
 
 ### Interaction aspect details:
@@ -15,5 +15,7 @@ The
 
 
 ### Functionality test report:
+
+The slug hits the xylophone tubes when the electric current is passed through it.
 
 
