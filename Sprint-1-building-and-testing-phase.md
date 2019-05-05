@@ -21,5 +21,5 @@ Nylon is cut into required dimensions by using lathe machine and copper wire is 
 
 ### Functionality test report:
 
-The 
+With the help of the app different tunes can be selected and played and also manually inputs can be given to play a tune of our choice. 
 
