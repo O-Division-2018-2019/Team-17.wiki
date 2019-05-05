@@ -8,7 +8,7 @@ Nylon is cut into required dimensions by using lathe machine and copper wire is 
 ### Interaction aspect details:
 
  The principle involved in this process is magnetic properties of electric current.
-    when the current flows in the coil a magnetic field is created upwards. Magnets are placed on the screw in such a way that  magnetic field is created which repels the magnetic field created by the coil.Hence the screw hits the coil.
+    When the current flows in the coil a magnetic field is created in the upward direction. Magnets are placed on the screw in such a way that  magnetic field of the magnets repels the magnetic field created by the coil.Hence the screw hits the coil.
 
 
 
