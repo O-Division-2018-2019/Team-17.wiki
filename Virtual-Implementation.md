@@ -53,7 +53,7 @@
 ###  Circuit diagram:
 
 
-![image](https://user-images.githubusercontent.com/47131020/54332439-25f45200-4644-11e9-89bc-2db67ad5a1c3.png)
+![IMG-20190506-WA0015](https://user-images.githubusercontent.com/47131115/57234793-0de6f080-703f-11e9-9f38-6a68a3c4ae7e.jpg)
 
    
 
