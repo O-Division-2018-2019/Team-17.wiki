@@ -80,7 +80,7 @@ Based on the information gathered through interaction with the client, initial s
 1. LED lighting system
 
 ### Problem definition 1.3 
-"Design a robot musician which can play xylophone, it must be entertaining, portable, user-friendly, lightweight and it should play different types of music. Dimensions of the bar should be around 1cm thick and 1-inch width, the bar should be made of aluminum. The cost of making the robot should be Rs.4000 and it should be completed in 3 months. It should have an LED lighting system, volume adjustment, also it should have wireless connections and play multiple tunes."
+"Design a robot musician which can play xylophone, it must be entertaining, portable, user-friendly, lightweight and it should play different types of music. Dimensions of the bar should be around 1cm thick and 1-inch width, the bar should be made of aluminum. The cost of making the robot should be Rs.4000 and it should be completed in 3 months. It  should have wireless connections and play multiple tunes."
 
 
 
