@@ -21,7 +21,7 @@ Designers:
 |11.    |What should be the deadline?  |3 months|Constraints|
 |12.    |should it be controlled manually?|wireless controls|Functions|
 |13.    |how should be the lighting system?|only the played bars should be lit|Functions|
-|14.   |Do you need any lighting system |yes, while playing music there should be LED lighting.|Functions|
+|14.   |Do you need any lighting system |no|Functions|
 |15.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
 
@@ -77,7 +77,7 @@ Based on the information gathered through interaction with the client, initial s
 1. Wireless controls 
 1. volume adjustment 
 1. multiple tunes 
-1. LED lighting system
+
 
 ### Problem definition 1.3 
 "Design a robot musician which can play xylophone, it must be entertaining, portable, user-friendly, lightweight and it should play different types of music. Dimensions of the bar should be around 1cm thick and 1-inch width, the bar should be made of aluminum. The cost of making the robot should be Rs.4000 and it should be completed in 3 months. It  should have wireless connections and play multiple tunes."
