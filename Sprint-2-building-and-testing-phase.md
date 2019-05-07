@@ -56,6 +56,7 @@ Nylon rod is cut into required dimensions by using lathe machine and copper wire
 
 
 ### Sub-system photo:
+![solenoid](https://user-images.githubusercontent.com/47131162/57319026-43f8a300-7119-11e9-9cb4-2a9421a5250c.jpg)
 
 
 ### Functionality test report:
