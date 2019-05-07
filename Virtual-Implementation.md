@@ -33,7 +33,7 @@
 
 
 
-                    Fig: 6061 aluminium alloy bars
+                    Fig: Xylophone rods
 
 
 ![vi 5](https://user-images.githubusercontent.com/47131162/54332244-4bcd2700-4643-11e9-8259-4eaacf4d8521.PNG)
