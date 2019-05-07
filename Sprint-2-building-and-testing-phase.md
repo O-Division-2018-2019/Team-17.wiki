@@ -8,7 +8,7 @@ Nylon rod is cut into required dimensions by using lathe machine and copper wire
 ### Interaction aspect details:
 
  The principle involved in this process is the magnetic properties of electric current.
-    When the current flows in the coil a magnetic field is created in the upward direction. Magnets are placed on the screw in such a way that the magnetic field of the magnets repels the magnetic field created by the coil. Hence the screw pops up and hits the coil.
+    When the current flows in the coil a magnetic field is created in the upward direction. Magnets are placed on the screw in such a way that the magnetic field of the magnets repels the magnetic field created by the coil. Hence the screw pops up and hits the coil. There is spatial interaction between the the solenoid and the slug.  
 
 
 
