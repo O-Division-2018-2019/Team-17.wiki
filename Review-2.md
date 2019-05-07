@@ -24,9 +24,8 @@ PROGRAM DEFINITION
 |sl no.|functions|sub-functions|
 |------|---------|-------------|
 |1.|Controlling remotely  |Turning the robot ON/OFF,play, and selecting the saved tune|
-|2.|Notification|Detection of the touch,Response to the touch|
-|3.|Playing the music|Receives signal from the robot,slug goes to the respective coordinate,slug hits the bar,goes to the next coordinate and repeats|
-|4.|Multiple tunes|Tunes play according to the movement of the slug,waits for the next signal|
+|2.|Playing the music|Receives signal from the robot,slug goes to the respective coordinate,slug hits the bar,goes to the next coordinate and repeats|
+|3.|Multiple tunes|Tunes play according to the movement of the slug,waits for the next signal|
   
 
 
