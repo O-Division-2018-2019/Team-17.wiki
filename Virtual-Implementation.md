@@ -29,7 +29,8 @@
                     Fig: Slug
 
 
-![rods](https://user-images.githubusercontent.com/47131162/57320428-853e8200-711c-11e9-9515-bf8e6f5d0a3e.jpg)
+![xylo](https://user-images.githubusercontent.com/47131162/57324085-cb97df00-7124-11e9-8ebf-75f35b5f6d5a.jpg)
+
 
 
 
