@@ -27,6 +27,15 @@ Nylon rod is cut into required dimensions by using lathe machine and copper wire
 
 ![Capture21](https://user-images.githubusercontent.com/47131169/57309443-b8294b80-7105-11e9-83dd-62fb280326b0.PNG)
 
+![Capture22](https://user-images.githubusercontent.com/47131169/57309564-eeff6180-7105-11e9-9b22-5ba3d53f6664.PNG)
+
+![Capture23](https://user-images.githubusercontent.com/47131169/57309581-f7f03300-7105-11e9-82c7-a49dca80e634.PNG)
+
+![Capture24](https://user-images.githubusercontent.com/47131169/57309597-fe7eaa80-7105-11e9-9cdb-ecbfa50ee977.PNG)
+
+
+
+
 
 
 
