@@ -68,8 +68,7 @@ The best concept selected is Design 1
 # Glass Box Representation:
 
 
-![pugh](https://user-images.githubusercontent.com/47131020/53143842-c57f7100-35bf-11e9-9771-062e8e859b97.PNG)
-
+![Capture 35](https://user-images.githubusercontent.com/47131169/57313181-aa2af900-710c-11e9-9973-ccc189f62c9d.PNG)
 
 
 ## Identified subsystem list:
