@@ -6,8 +6,8 @@
 
 ### Interaction aspect details:
 
-  One end of all the 8 solenoids are grounded.The other end is connected to the relay.
-1 relay controls 2 aluminium bars.
+  One end of all the 8 solenoids are grounded. The other end is connected to the relay.
+1 relay controls 2 solenoids.
 
 
 
