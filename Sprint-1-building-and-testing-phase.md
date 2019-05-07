@@ -21,6 +21,7 @@
 
 ### Sub-system photo:
 
+![controlling](https://user-images.githubusercontent.com/47131162/57319685-cafa4b00-711a-11e9-83e1-ab1f619d4d35.jpg)
 
 
 
