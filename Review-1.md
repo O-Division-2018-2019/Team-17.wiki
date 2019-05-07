@@ -15,7 +15,7 @@ Designers:
 |5.    |What are the types of music would you like to hear?|melody, pop, etc|objective|
 |6.    |Should it be easy to use(user-friendly)?|yes| Objectives|
 |7.    |How much budget you are planning for?|Rs.4000|Constraints|
-|8.    |what should be the dimensions of the bar?|1 cm thick, 1-inch width|Constraints|
+|8.    |what should be the dimensions of the Xylophone rod?|1 cm thick, 1-inch width|Constraints|
 |9.    |what material should be the bars made of?| aluminum rectangular bars|Constraints|
 |10.    |which instrument should the robot play?|xylophone|Constraints|
 |11.    |What should be the deadline?  |3 months|Constraints|
