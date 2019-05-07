@@ -16,7 +16,7 @@ Designers:
 |6.    |Should it be easy to use(user-friendly)?|yes| Objectives|
 |7.    |How much budget you are planning for?|Rs.4000|Constraints|
 |8.    |what should be the dimensions of the Xylophone rod?|1 cm thick, 1-inch width|Constraints|
-|9.    |what material should be the bars made of?| aluminum bars|Constraints|
+|9.    |what material should be the rods made of?| aluminum rods|Constraints|
 |10.    |which instrument should the robot play?|xylophone|Constraints|
 |11.    |What should be the deadline?  |3 months|Constraints|
 |12.    |should it be controlled manually?|wireless controls|Functions|
