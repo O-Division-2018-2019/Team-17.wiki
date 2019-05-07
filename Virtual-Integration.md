@@ -1,3 +1,9 @@
+## 3-D Model
+
+
+![Capture 15](https://user-images.githubusercontent.com/47131169/57307190-bb223d00-7101-11e9-9b0a-072ef1dfaf28.PNG)
+
+
 ## Flow Chart
 
 
