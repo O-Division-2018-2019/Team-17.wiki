@@ -23,10 +23,10 @@ PROGRAM DEFINITION
 
 |sl no.|functions|sub-functions|
 |------|---------|-------------|
-|1.|Controlling remotely  |Turning the robot ON/OFF,play, and pause,selecting the saved tune|
+|1.|Controlling remotely  |Turning the robot ON/OFF,play, and selecting the saved tune|
 |2.|Notification|Detection of the touch,Response to the touch|
-|3.|Playing the music|Receives signal from the robot,mallet goes to the respective coordinate,mallet hits the bar,goes to the next coordinate and repeats|
-|4.|Multiple tunes|Tunes play according to the movement of the mallet,waits for the next signal|
+|3.|Playing the music|Receives signal from the robot,slug goes to the respective coordinate,slug hits the bar,goes to the next coordinate and repeats|
+|4.|Multiple tunes|Tunes play according to the movement of the slug,waits for the next signal|
   
 
 
@@ -51,9 +51,8 @@ PROGRAM DEFINITION
 |sl.no|Sub Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|------------|------|------|------|------|
 |1.|Selecting the saved tune|keyboard|mobile(Bluetooth)|remote|PC/Laptop|
-|2.|Response of the touch|LED connected to that particular bar glows|all the LED bulb glows when music is played|random arrangement of LED||
-|3.|Detection of touch|Capacitive touch sensors|Resistive touch sensors|IR sensors||
-|4.|Movement|one mallet plays the whole music|one mallet on each bar|slider mallet|solenoids(to hit the bar)|
+|2.|Detection of touch|Capacitive touch sensors|Resistive touch sensors|IR sensors||
+|3.|Movement|one mallet plays the whole music|one mallet on each bar|slider mallet|solenoids(to hit the bar)|
 
 
      
