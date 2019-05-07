@@ -16,13 +16,12 @@ Designers:
 |6.    |Should it be easy to use(user-friendly)?|yes| Objectives|
 |7.    |How much budget you are planning for?|Rs.4000|Constraints|
 |8.    |what should be the dimensions of the Xylophone rod?|1 cm thick, 1-inch width|Constraints|
-|9.    |what material should be the bars made of?| aluminum rectangular bars|Constraints|
+|9.    |what material should be the bars made of?| aluminum bars|Constraints|
 |10.    |which instrument should the robot play?|xylophone|Constraints|
 |11.    |What should be the deadline?  |3 months|Constraints|
 |12.    |should it be controlled manually?|wireless controls|Functions|
-|13.    |how should be the lighting system?|only the played bars should be lit|Functions|
-|14.   |Do you need any lighting system |no|Functions|
-|15.   |Do you require any extra features?|yes, volume adjustment|Functions|
+|13.   |Do you need any lighting system |no|Functions|
+|14.   |Do you require any extra features?|yes, volume adjustment|Functions|
 
 
 Obtain the information through basic survey and customer interaction and arrive at requirements.
@@ -32,7 +31,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 |------|--------------------------------|------------|
 |1.    |The robot should be easy to carry|Light weight components to be used.|
 |2.    |It should play different kinds of music|Different types of musical instruments are required.|
-|3.    |It should be attractive|LED lighting designs.| 
+
 ## 1.1 : Prepare a list of objectives
 
 |Sl no.|Objectives|
@@ -42,6 +41,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 | 3.|It should be entertaining.|
 | 4.|It should be Easy to use(User-friendly).|
 | 5.|It should play music such as Melody, Pop etc.|
+
 ## 1.2: Prioritize the identified design objectives
  Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
 
