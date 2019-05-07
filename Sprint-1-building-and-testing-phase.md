@@ -23,6 +23,7 @@
 
 ![controlling](https://user-images.githubusercontent.com/47131162/57319685-cafa4b00-711a-11e9-83e1-ab1f619d4d35.jpg)
 
+![app image](https://user-images.githubusercontent.com/47131162/57322266-c20c7800-7120-11e9-92d4-8b1c0c3cb910.JPG)
 
 
 ### Functionality test report:
