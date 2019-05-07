@@ -1,0 +1,8 @@
+## Overview:
+
+The main aim of the course is to teach us to work like an engineer and develop solution to the given problem statement and also ethically do the work despite the hurdles coming our way. It focuses on teaching us how to build engineering systems using engineering design process. Our problem definition is 'Robot Musician'. In the world full of evolution of technology, new invention pops out every now and then. Productive work in less time with less or no labour work has always been the motive of these invention. Several robots have been developed based on the need of application. In music industry a bot that can play music on its own is needed to reduce the number of people making efforts to play music. Watching the robot play the music would also be fascinating and would please and entertain the crowd watching it.
+
+
+## About the Solution:
+
+We have built a robot musician named ‘Pop-up Play’. Firstly, different skilled students were teamed up. The whole team was interactive that made understanding better. Also the course helped us to develop our skills technically and mechanically. The execution was a step-by-step process. It included planning, designing, virtual implementation and physical implementation. The robot we built is a stationary bot playing different tunes. Though it may sound simple and easy, we had many challenges in its making. As a beginner with little technical knowledge and variety of ideas from the team members was one of the challenges but still we could overcome because of the guidance and motivation of our mentor. The bot built is controlled by Bluetooth via phone which makes it easier to operate. This bot has applications in musical/entertainment industry.   
