@@ -2,13 +2,13 @@
 
 ### Fabrication plan:
 
-Nylon is cut into required dimensions by using lathe machine and copper wire is wound around it upto 400 turns to make a solenoid.8 such solenoids are made. A screw is placed inside each solenoid which acts as a slug to hit the xylophone tubes. 2 magnets are placed on each screw.
+Nylon rod is cut into required dimensions by using lathe machine and copper wire is wound around it upto 500 turns to make a solenoid. 8 such solenoids are made. A screw is placed inside each solenoid which acts as a slug to hit the xylophone tubes. 2 magnets are placed on each screw.
 
 
 ### Interaction aspect details:
 
- The principle involved in this process is magnetic properties of electric current.
-    When the current flows in the coil a magnetic field is created in the upward direction. Magnets are placed on the screw in such a way that  magnetic field of the magnets repels the magnetic field created by the coil.Hence the screw hits the coil.
+ The principle involved in this process is the magnetic properties of electric current.
+    When the current flows in the coil a magnetic field is created in the upward direction. Magnets are placed on the screw in such a way that the magnetic field of the magnets repels the magnetic field created by the coil. Hence the screw pops up and hits the coil.
 
 
 
@@ -20,6 +20,6 @@ Nylon is cut into required dimensions by using lathe machine and copper wire is 
 
 ### Functionality test report:
 
-The slug hits the xylophone tubes when the electric current is passed through it.
+The slug hits the xylophone rods when the electric current is passed through the solenoid.
 
 
