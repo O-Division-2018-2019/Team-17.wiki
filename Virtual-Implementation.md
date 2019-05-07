@@ -74,6 +74,6 @@
 |2.|Arduino|-|2560|1|-|
 |3.|Slug|Iron slug|length=0.5 inch|8|-|
 |4.|Xylophone rod| aluminum rod| varying length|8|-|
-|5.| Housing of solenoid and rods|Foam boad|High strength/capability  (30cm and 45 cm cross section)|1|Cutting|
+|5.| Housing of solenoid and rods|Foam board|High strength/capability  (30cm and 45 cm cross section)|1|Cutting|
 |6.| Relay module|-|Two channel relay module|4|-|
 |7.| Bluetooth module|-|HC-05|1|-|
