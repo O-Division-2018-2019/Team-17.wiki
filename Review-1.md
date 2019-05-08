@@ -40,7 +40,7 @@ Obtain the information through basic survey and customer interaction and arrive 
 | 2.|It should be of lightweight.|
 | 3.|It should be entertaining.|
 | 4.|It should be Easy to use(User-friendly).|
-| 5.|It should play music such as Melody, Pop etc.|
+| 5.|It should play music such as Pop,rock.|
 
 ## 1.2: Prioritize the identified design objectives
  Priority among various objectives is set through a technique called pairwise comparision chart(PCC).
