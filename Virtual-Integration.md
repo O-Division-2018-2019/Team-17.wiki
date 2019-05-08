@@ -12,7 +12,7 @@
 ## Circuit diagram
 
 
-![IMG-20190506-WA0015](https://user-images.githubusercontent.com/47131115/57234793-0de6f080-703f-11e9-9f38-6a68a3c4ae7e.jpg)
+![circuit](https://user-images.githubusercontent.com/47131162/57343328-9315f680-7160-11e9-8db9-670644df9811.jpg)
  
 
 
